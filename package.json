@@ -1,0 +1,11 @@
+{
+  "name": "todo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client"],
+  "scripts": {
+    "start": "bun run server.ts",
+    "dev:server": "bun run server.ts",
+    "dev:client": "bun run --cwd client dev"
+  }
+}
